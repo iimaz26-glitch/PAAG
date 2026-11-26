@@ -1,0 +1,84 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    margin: 0;
+    padding: 20px;
+}
+
+.curriculum {
+    width: 490px;
+    margin: auto;
+    background-color: white;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid gray;
+}
+
+h1 {
+    font-size: 28px;
+    margin: 0;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+header img {
+    width: 90px;
+    height: 90px;
+    border: 2px solid black;
+    object-fit: cover;
+}
+
+
+.contenido {
+    display: flex;
+}
+
+aside {
+    width: 40%;
+    padding: 15px;
+    background: linear-gradient(#bbbbbb, white);
+    font-size: 12px;
+}
+
+aside p:first-child {
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+aside h2 {
+    margin-top: 40px;
+}
+
+
+main {
+    width: 60%;
+    padding: 15px;
+    font-size: 11px;
+}
+
+h2 {
+    font-size: 24px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+h3 {
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+main p {
+    margin: 4px 0;
+}
+
+li {
+    margin-bottom: 5px;
+}

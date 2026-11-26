@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<faktura> 
+    <data></data>
+    <zenbakia></zenbakia>
+
+    <bezeroa>
+        <izena></izena>
+        <nan></nan>
+        <helbidea></helbidea>
+        <herria></herria>
+    </bezeroa>
+
+    <Produktuak>
+        <produktua>
+            <kopurua></kopurua>
+            <azalpena></azalpena>
+            <prezioa></prezioa>
+            <zenbatekoa></zenbatekoa>
+        </produktua>>
+    </Produktuak>
+
+    <baldintzka></baldintzak>
+
+    <guztira></guztira>

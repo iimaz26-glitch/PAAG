@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Oinarrizko kontzeptuak Igor Imaz/1.0.0": {
+        "runtime": {
+          "Oinarrizko kontzeptuak Igor Imaz.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Oinarrizko kontzeptuak Igor Imaz/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

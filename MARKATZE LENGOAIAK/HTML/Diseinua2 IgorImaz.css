@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+
+header {
+  background: lightgreen;
+  padding: 20px;
+  text-align: center;
+}
+
+
+.contenedor {
+  display: flex;
+}
+
+
+nav {
+  background: pink;
+  width: 25%;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+
+main {
+  background: #f2f2f2;
+  width: 75%;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.fila {
+  background: lightblue;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+
+footer {
+  background: lightgreen;
+  padding: 20px;
+  text-align: center;
+}

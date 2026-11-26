@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\IGOR IMAZ\\Desktop\\2026 - 2027\\PROGRAMAZIOA\\Oinarrizko kontzeptuak\\Oinarrizkokontzeptuak\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9FB8C48F-682D-11FE-DB27-048FF3BC2B1A}|Oinarrizkokontzeptuak\\Oinarrizkokontzeptuak.csproj|c:\\users\\igor imaz\\desktop\\2026 - 2027\\programazioa\\oinarrizko kontzeptuak\\oinarrizkokontzeptuak\\oinarrizkokontzeptuak\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FB8C48F-682D-11FE-DB27-048FF3BC2B1A}|Oinarrizkokontzeptuak\\Oinarrizkokontzeptuak.csproj|solutionrelative:oinarrizkokontzeptuak\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\IGOR IMAZ\\Desktop\\2026 - 2027\\PROGRAMAZIOA\\Oinarrizko kontzeptuak\\Oinarrizkokontzeptuak\\Oinarrizkokontzeptuak\\Program.cs",
+              "RelativeDocumentMoniker": "Oinarrizkokontzeptuak\\Program.cs",
+              "ToolTip": "C:\\Users\\IGOR IMAZ\\Desktop\\2026 - 2027\\PROGRAMAZIOA\\Oinarrizko kontzeptuak\\Oinarrizkokontzeptuak\\Oinarrizkokontzeptuak\\Program.cs",
+              "RelativeToolTip": "Oinarrizkokontzeptuak\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-14T08:44:58.491Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

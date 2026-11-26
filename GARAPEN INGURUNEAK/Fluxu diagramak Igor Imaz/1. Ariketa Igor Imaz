@@ -1,0 +1,8 @@
+Algoritmo sin_titulo
+	Escribir "Sartu lehenengo zenbakia"
+	Leer Zenbakia1
+	Escribir "Sartu bigarren zenbakia"
+	Leer Zenbakia2
+	batura <- Zenbakia1+Zenbakia2
+	Escribir "Bien batura", batura
+FinAlgoritmo

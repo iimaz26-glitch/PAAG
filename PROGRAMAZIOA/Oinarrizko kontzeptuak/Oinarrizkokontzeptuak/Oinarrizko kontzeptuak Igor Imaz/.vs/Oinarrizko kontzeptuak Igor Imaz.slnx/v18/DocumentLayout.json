@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\IGOR IMAZ\\Desktop\\2026 - 2027\\PROGRAMAZIOA\\Oinarrizko kontzeptuak\\Oinarrizkokontzeptuak\\Oinarrizko kontzeptuak Igor Imaz\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{638DD709-2DDA-1126-D9FF-C27A82538B7E}|Oinarrizko kontzeptuak Igor Imaz\\Oinarrizko kontzeptuak Igor Imaz.csproj|c:\\users\\igor imaz\\desktop\\2026 - 2027\\programazioa\\oinarrizko kontzeptuak\\oinarrizkokontzeptuak\\oinarrizko kontzeptuak igor imaz\\oinarrizko kontzeptuak igor imaz\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{638DD709-2DDA-1126-D9FF-C27A82538B7E}|Oinarrizko kontzeptuak Igor Imaz\\Oinarrizko kontzeptuak Igor Imaz.csproj|solutionrelative:oinarrizko kontzeptuak igor imaz\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\IGOR IMAZ\\Desktop\\2026 - 2027\\PROGRAMAZIOA\\Oinarrizko kontzeptuak\\Oinarrizkokontzeptuak\\Oinarrizko kontzeptuak Igor Imaz\\Oinarrizko kontzeptuak Igor Imaz\\Program.cs",
+              "RelativeDocumentMoniker": "Oinarrizko kontzeptuak Igor Imaz\\Program.cs",
+              "ToolTip": "C:\\Users\\IGOR IMAZ\\Desktop\\2026 - 2027\\PROGRAMAZIOA\\Oinarrizko kontzeptuak\\Oinarrizkokontzeptuak\\Oinarrizko kontzeptuak Igor Imaz\\Oinarrizko kontzeptuak Igor Imaz\\Program.cs",
+              "RelativeToolTip": "Oinarrizko kontzeptuak Igor Imaz\\Program.cs",
+              "ViewState": "AgIAALMAAAAAAAAAAAAUwL4AAABsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-16T15:21:58.778Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

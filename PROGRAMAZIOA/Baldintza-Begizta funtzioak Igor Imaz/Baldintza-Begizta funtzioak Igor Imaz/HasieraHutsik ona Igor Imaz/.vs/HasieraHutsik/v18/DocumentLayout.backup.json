@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\IGOR IMAZ\\Desktop\\2026 - 2027\\PROGRAMAZIOA\\Baldintza-Begizta funtzioak Igor Imaz\\Baldintza-Begizta funtzioak Igor Imaz\\HasieraHutsik ona Igor Imaz\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{870758BD-2D47-4BF6-B2F0-96812022A97B}|HasieraHutsik.csproj|c:\\users\\igor imaz\\desktop\\2026 - 2027\\programazioa\\baldintza-begizta funtzioak igor imaz\\baldintza-begizta funtzioak igor imaz\\hasierahutsik ona igor imaz\\begiztabaldintza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{870758BD-2D47-4BF6-B2F0-96812022A97B}|HasieraHutsik.csproj|solutionrelative:begiztabaldintza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{870758BD-2D47-4BF6-B2F0-96812022A97B}|HasieraHutsik.csproj|c:\\users\\igor imaz\\desktop\\2026 - 2027\\programazioa\\baldintza-begizta funtzioak igor imaz\\baldintza-begizta funtzioak igor imaz\\hasierahutsik ona igor imaz\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{870758BD-2D47-4BF6-B2F0-96812022A97B}|HasieraHutsik.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{870758BD-2D47-4BF6-B2F0-96812022A97B}|HasieraHutsik.csproj|c:\\users\\igor imaz\\desktop\\2026 - 2027\\programazioa\\baldintza-begizta funtzioak igor imaz\\baldintza-begizta funtzioak igor imaz\\hasierahutsik ona igor imaz\\begiztaextrak.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{870758BD-2D47-4BF6-B2F0-96812022A97B}|HasieraHutsik.csproj|solutionrelative:begiztaextrak.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{870758BD-2D47-4BF6-B2F0-96812022A97B}|HasieraHutsik.csproj|c:\\users\\igor imaz\\desktop\\2026 - 2027\\programazioa\\baldintza-begizta funtzioak igor imaz\\baldintza-begizta funtzioak igor imaz\\hasierahutsik ona igor imaz\\oinarrizkokontzeptuak.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{870758BD-2D47-4BF6-B2F0-96812022A97B}|HasieraHutsik.csproj|solutionrelative:oinarrizkokontzeptuak.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{870758BD-2D47-4BF6-B2F0-96812022A97B}|HasieraHutsik.csproj|c:\\users\\igor imaz\\desktop\\2026 - 2027\\programazioa\\baldintza-begizta funtzioak igor imaz\\baldintza-begizta funtzioak igor imaz\\hasierahutsik ona igor imaz\\nirefuntzioak2425.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{870758BD-2D47-4BF6-B2F0-96812022A97B}|HasieraHutsik.csproj|solutionrelative:nirefuntzioak2425.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{870758BD-2D47-4BF6-B2F0-96812022A97B}|HasieraHutsik.csproj|c:\\users\\igor imaz\\desktop\\2026 - 2027\\programazioa\\baldintza-begizta funtzioak igor imaz\\baldintza-begizta funtzioak igor imaz\\hasierahutsik ona igor imaz\\karakterekateak.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{870758BD-2D47-4BF6-B2F0-96812022A97B}|HasieraHutsik.csproj|solutionrelative:karakterekateak.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{870758BD-2D47-4BF6-B2F0-96812022A97B}|HasieraHutsik.csproj|c:\\users\\igor imaz\\desktop\\2026 - 2027\\programazioa\\baldintza-begizta funtzioak igor imaz\\baldintza-begizta funtzioak igor imaz\\hasierahutsik ona igor imaz\\nirefuntzioak1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{870758BD-2D47-4BF6-B2F0-96812022A97B}|HasieraHutsik.csproj|solutionrelative:nirefuntzioak1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BegiztaBaldintza.cs",
+              "DocumentMoniker": "C:\\Users\\IGOR IMAZ\\Desktop\\2026 - 2027\\PROGRAMAZIOA\\Baldintza-Begizta funtzioak Igor Imaz\\Baldintza-Begizta funtzioak Igor Imaz\\HasieraHutsik ona Igor Imaz\\BegiztaBaldintza.cs",
+              "RelativeDocumentMoniker": "BegiztaBaldintza.cs",
+              "ToolTip": "C:\\Users\\IGOR IMAZ\\Desktop\\2026 - 2027\\PROGRAMAZIOA\\Baldintza-Begizta funtzioak Igor Imaz\\Baldintza-Begizta funtzioak Igor Imaz\\HasieraHutsik ona Igor Imaz\\BegiztaBaldintza.cs",
+              "RelativeToolTip": "BegiztaBaldintza.cs",
+              "ViewState": "AgIAADABAAAAAAAAAAAcwJoBAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-02T11:50:01.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\IGOR IMAZ\\Desktop\\2026 - 2027\\PROGRAMAZIOA\\Baldintza-Begizta funtzioak Igor Imaz\\Baldintza-Begizta funtzioak Igor Imaz\\HasieraHutsik ona Igor Imaz\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\IGOR IMAZ\\Desktop\\2026 - 2027\\PROGRAMAZIOA\\Baldintza-Begizta funtzioak Igor Imaz\\Baldintza-Begizta funtzioak Igor Imaz\\HasieraHutsik ona Igor Imaz\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T06:12:33.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NireFuntzioak2425.cs",
+              "DocumentMoniker": "C:\\Users\\IGOR IMAZ\\Desktop\\2026 - 2027\\PROGRAMAZIOA\\Baldintza-Begizta funtzioak Igor Imaz\\Baldintza-Begizta funtzioak Igor Imaz\\HasieraHutsik ona Igor Imaz\\NireFuntzioak2425.cs",
+              "RelativeDocumentMoniker": "NireFuntzioak2425.cs",
+              "ToolTip": "C:\\Users\\IGOR IMAZ\\Desktop\\2026 - 2027\\PROGRAMAZIOA\\Baldintza-Begizta funtzioak Igor Imaz\\Baldintza-Begizta funtzioak Igor Imaz\\HasieraHutsik ona Igor Imaz\\NireFuntzioak2425.cs",
+              "RelativeToolTip": "NireFuntzioak2425.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T06:10:21.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "KaraktereKateak.cs",
+              "DocumentMoniker": "C:\\Users\\IGOR IMAZ\\Desktop\\2026 - 2027\\PROGRAMAZIOA\\Baldintza-Begizta funtzioak Igor Imaz\\Baldintza-Begizta funtzioak Igor Imaz\\HasieraHutsik ona Igor Imaz\\KaraktereKateak.cs",
+              "RelativeDocumentMoniker": "KaraktereKateak.cs",
+              "ToolTip": "C:\\Users\\IGOR IMAZ\\Desktop\\2026 - 2027\\PROGRAMAZIOA\\Baldintza-Begizta funtzioak Igor Imaz\\Baldintza-Begizta funtzioak Igor Imaz\\HasieraHutsik ona Igor Imaz\\KaraktereKateak.cs",
+              "RelativeToolTip": "KaraktereKateak.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAgwHsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T08:43:26.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BegiztaExtrak.cs",
+              "DocumentMoniker": "C:\\Users\\IGOR IMAZ\\Desktop\\2026 - 2027\\PROGRAMAZIOA\\Baldintza-Begizta funtzioak Igor Imaz\\Baldintza-Begizta funtzioak Igor Imaz\\HasieraHutsik ona Igor Imaz\\BegiztaExtrak.cs",
+              "RelativeDocumentMoniker": "BegiztaExtrak.cs",
+              "ToolTip": "C:\\Users\\IGOR IMAZ\\Desktop\\2026 - 2027\\PROGRAMAZIOA\\Baldintza-Begizta funtzioak Igor Imaz\\Baldintza-Begizta funtzioak Igor Imaz\\HasieraHutsik ona Igor Imaz\\BegiztaExtrak.cs",
+              "RelativeToolTip": "BegiztaExtrak.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwDEAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-17T09:50:42.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OinarrizkoKontzeptuak.cs",
+              "DocumentMoniker": "C:\\Users\\IGOR IMAZ\\Desktop\\2026 - 2027\\PROGRAMAZIOA\\Baldintza-Begizta funtzioak Igor Imaz\\Baldintza-Begizta funtzioak Igor Imaz\\HasieraHutsik ona Igor Imaz\\OinarrizkoKontzeptuak.cs",
+              "RelativeDocumentMoniker": "OinarrizkoKontzeptuak.cs",
+              "ToolTip": "C:\\Users\\IGOR IMAZ\\Desktop\\2026 - 2027\\PROGRAMAZIOA\\Baldintza-Begizta funtzioak Igor Imaz\\Baldintza-Begizta funtzioak Igor Imaz\\HasieraHutsik ona Igor Imaz\\OinarrizkoKontzeptuak.cs",
+              "RelativeToolTip": "OinarrizkoKontzeptuak.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwGMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-17T09:50:42.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NireFuntzioak1.cs",
+              "DocumentMoniker": "C:\\Users\\IGOR IMAZ\\Desktop\\2026 - 2027\\PROGRAMAZIOA\\Baldintza-Begizta funtzioak Igor Imaz\\Baldintza-Begizta funtzioak Igor Imaz\\HasieraHutsik ona Igor Imaz\\NireFuntzioak1.cs",
+              "RelativeDocumentMoniker": "NireFuntzioak1.cs",
+              "ToolTip": "C:\\Users\\IGOR IMAZ\\Desktop\\2026 - 2027\\PROGRAMAZIOA\\Baldintza-Begizta funtzioak Igor Imaz\\Baldintza-Begizta funtzioak Igor Imaz\\HasieraHutsik ona Igor Imaz\\NireFuntzioak1.cs",
+              "RelativeToolTip": "NireFuntzioak1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-17T09:50:42.806Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
